@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/update-views",
+      "schedule": "0 * * * *"
+    },
+    {
+      "path": "/api/scrape-reels",
+      "schedule": "0 0 * * 0"
+    }
+  ]
+}
