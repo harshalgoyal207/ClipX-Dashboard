@@ -111,7 +111,7 @@ async function handleScrape(editorId: string | null) {
         }
 
         // 2. Process per matched editor
-        for (const [ownerUsername, items] of itemsByUsername.entries()) {
+        for (const [ownerUsername, items] of Array.from(itemsByUsername.entries())) {
             const editor = editors.find((e: any) => {
                 const eName = e.name.toLowerCase().trim();
                 const uName = String(ownerUsername).toLowerCase().trim();
