@@ -160,7 +160,7 @@ export default function EditorsPage() {
         itemsByUsername.get(ownerUsername)!.push(item);
       }
 
-      for (const [ownerUsername, items] of itemsByUsername.entries()) {
+      for (const [ownerUsername, items] of Array.from(itemsByUsername.entries())) {
         const editor = editors.find((e: any) => {
           const eName = e.name.toLowerCase().trim();
           const uName = String(ownerUsername).toLowerCase().trim();
